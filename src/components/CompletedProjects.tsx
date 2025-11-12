@@ -6,33 +6,39 @@ import Image from 'next/image';
 
 const projects = [
   {
-    title: 'Everything related to construction',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque in ipsum.',
+    title: 'Residential Tower — Sarajevo',
+    description:
+      '25‑storey reinforced concrete structure with post‑tensioned slabs, complete MEP installation and façade cladding. Delivered ahead of schedule with zero lost-time incidents.',
     image: 'https://ext.same-assets.com/2673570073/2109681522.jpeg',
   },
   {
-    title: 'Building Staffs',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque in ipsum.',
+    title: 'Logistics Warehouse — İzmir',
+    description:
+      '12,000 m² steel frame warehouse including dock levellers, fire suppression, ESFR sprinklers and high-bay racking foundations. Turnkey delivery.',
     image: 'https://ext.same-assets.com/2673570073/4078822951.jpeg',
   },
   {
-    title: 'Material Supply',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque in ipsum.',
+    title: 'Boutique Hotel Renovation — Kotor',
+    description:
+      'Adaptive reuse of a heritage asset into a 48‑key boutique hotel. Structural strengthening, seismic retrofitting and premium interior fit‑out.',
     image: 'https://ext.same-assets.com/2673570073/1316364043.jpeg',
   },
   {
-    title: 'Conslutancy',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque in ipsum.',
+    title: 'Bridge Rehabilitation — Ilidža',
+    description:
+      'Rehabilitation of a 120 m composite bridge: bearing replacement, deck waterproofing, resurfacing and expansion joint upgrades under live traffic.',
     image: 'https://ext.same-assets.com/2673570073/1563954109.jpeg',
   },
   {
-    title: 'Architecture',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque in ipsum.',
+    title: 'Luxury Villas — Kuşadası',
+    description:
+      'Six contemporary villas with cast‑in‑place concrete, green roofs and high‑performance glazing. Grade‑A finishes and smart home systems.',
     image: 'https://ext.same-assets.com/2673570073/3997097346.jpeg',
   },
   {
-    title: 'Price quotations from the project',
-    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque in ipsum.',
+    title: 'Office Fit‑out — Sarajevo',
+    description:
+      '5,000 m² Cat‑A to Cat‑B fit‑out: raised floors, acoustics, modular partitions, LEED compliant lighting and mechanical upgrades.',
     image: 'https://ext.same-assets.com/2673570073/1200739423.jpeg',
   },
 ];

@@ -21,31 +21,45 @@ const projects = [
 ];
 
 export function OngoingProjects() {
-    return (
-      <section className="py-20 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <h2 className="text-4xl md:text-5xl font-bold text-primary mb-12 text-center">
-            DEVAM EDEN PROJELER
-          </h2>
-  
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            {projects.map((project, index) => (
-              <Reveal key={index} delayMs={index * 75} className="relative group overflow-hidden rounded-lg aspect-video">
-                <Image
-                  src={project.image}
-                  alt={project.alt}
-                  fill
-                  className="object-cover group-hover:scale-110 transition-transform duration-300"
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                />
-                <div className="absolute inset-0 bg-primary/60 flex items-center justify-center">
-                  <p className="text-white text-xl font-semibold">In Progress</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
+  return (
+    <section className="py-20 bg-gradient-to-b from-white to-gray-50">
+      <div className="container mx-auto px-4">
+        <div className="max-w-3xl mx-auto text-center mb-12">
+          <Reveal>
+            <h2 className="text-4xl md:text-5xl font-bold text-primary tracking-tight">
+              ONGOING PROJECTS
+            </h2>
+          </Reveal>
+          <Reveal delayMs={120}>
+            <p className="mt-3 text-lg text-gray-600 leading-relaxed">
+              A selection of current builds progressing with precision and quality.
+            </p>
+          </Reveal>
         </div>
-      </section>
-    );
-  }
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {projects.map((project, index) => (
+            <Reveal
+              key={index}
+              delayMs={index * 75}
+              className="relative group overflow-hidden rounded-xl aspect-video border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+            >
+              <Image
+                src={project.image}
+                alt={project.alt}
+                fill
+                className="object-cover group-hover:scale-110 transition-transform duration-500"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+              />
+              <div className="absolute left-3 top-3 rounded-full bg-secondary text-primary text-xs font-semibold px-3 py-1 shadow-sm">
+                In Progress
+              </div>
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/30 to-transparent" />
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
   

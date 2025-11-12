@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 export function Hero() {
   return (
-    <section className="relative h-screen flex items-center justify-center bg-primary">
+    <section className="relative min-h-[calc(100vh-5rem)] md:min-h-[calc(100vh-6rem)] pt-20 md:pt-24 flex items-center justify-center bg-primary">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
         <Image
@@ -22,7 +22,7 @@ export function Hero() {
       <div className="relative z-10 container mx-auto px-4 text-center text-white">
         <Reveal>
           <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-6 text-secondary tracking-tight">
-            stash gruop
+            STAS GROUP D.O.O
           </h1>
         </Reveal>
         <Reveal delayMs={100}>

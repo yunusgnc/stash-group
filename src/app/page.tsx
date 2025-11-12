@@ -1,10 +1,9 @@
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
-import { CompletedProjects } from '@/components/CompletedProjects';
+import { Projects } from '@/components/Projects';
 import { Sustainability } from '@/components/Sustainability';
 import { BestPractices } from '@/components/BestPractices';
 import { Locations } from '@/components/Locations';
-import { OngoingProjects } from '@/components/OngoingProjects';
 import { Testimonials } from '@/components/Testimonials';
 import { QuoteForm } from '@/components/QuoteForm';
 import { FAQ } from '@/components/FAQ';
@@ -15,14 +14,13 @@ export default function Home() {
     <main className="min-h-screen">
       <Header />
       <Hero />
-      <CompletedProjects />
+      <Projects />
       <Sustainability />
       <BestPractices />
       <Locations />
-      <OngoingProjects />
       <Testimonials />
       <QuoteForm />
-      <FAQ />
+      {/* <FAQ /> */}
       <Footer />
     </main>
   );

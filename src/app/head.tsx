@@ -1,6 +1,6 @@
 export default function Head() {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
-  const siteName = 'stash gruop';
+  const siteName = 'STAS GROUP D.O.O';
   const organization = {
     '@context': 'https://schema.org',
     '@type': 'Organization',

@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Company Info */}
           <Reveal>
-            <h3 className="text-xl font-bold mb-6">Build with stash gruop</h3>
+            <h3 className="text-xl font-bold mb-6">Build with STAS GROUP D.O.O</h3>
             <p className="text-white/80 leading-relaxed mb-6">
               With a young, dynamic, and experienced team, we deliver success in every project. Join us to build excellence together.
             </p>
@@ -84,7 +84,7 @@ export function Footer() {
         <Reveal className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-white/60 text-sm">
-              Copyright © 2025 stash gruop
+              Copyright © 2025 STAS GROUP D.O.O
             </p>
             <div className="flex items-center gap-4">
               <Link href="#" className="text-secondary hover:text-secondary/80 transition-colors">

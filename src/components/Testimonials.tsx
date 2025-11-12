@@ -4,28 +4,32 @@ import Image from 'next/image';
 
 const testimonials = [
   {
-    name: 'ÖRNEK-1',
-    role: 'Engineering Manager',
+    name: 'Project Owner',
+    role: 'Residential Development, Sarajevo',
     image: 'https://ext.same-assets.com/2673570073/2942898165.png',
-    content: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.',
+    content:
+      'The team managed the structure, MEP coordination and façade to a very high standard. Weekly reporting was clear and issues were closed fast. We took possession two weeks early.',
   },
   {
-    name: 'ÖRNEK-2',
-    role: 'Interior Designer',
+    name: 'Operations Director',
+    role: 'Logistics Facility, İzmir',
     image: 'https://ext.same-assets.com/2673570073/2802100614.png',
-    content: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.',
+    content:
+      'Our warehouse went live exactly as planned. Safety on site was exemplary and the commissioning phase was smooth. Great collaboration from tender to handover.',
   },
   {
-    name: 'ÖRNEK-3',
-    role: 'Architect',
+    name: 'Asset Manager',
+    role: 'Hotel Conversion, Kotor',
     image: 'https://ext.same-assets.com/2673570073/3811108537.png',
-    content: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.',
+    content:
+      'They delivered a complex heritage renovation within budget. Seismic upgrades and interior finishes met international brand standards. Strong attention to detail.',
   },
   {
-    name: 'ÖRNEK-4',
-    role: 'Manager',
+    name: 'Municipal Engineer',
+    role: 'Bridge Rehabilitation, Ilidža',
     image: 'https://ext.same-assets.com/2673570073/2559050927.png',
-    content: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.',
+    content:
+      'Traffic management and night‑shift execution kept the route open. All QA tests passed at first submission. Professional team from start to finish.',
   },
 ];
 

@@ -7,16 +7,29 @@ import {
   
   const faqs = [
     {
-      question: 'How to create cities and communites that solve?',
-      answer: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.',
+      question: 'What is a typical timeline for a medium-sized commercial build?',
+      answer:
+        'For a 5,000–10,000 m² building, design coordination 6–10 weeks, permitting 4–8 weeks (jurisdiction dependent), shell and core 6–8 months, and fit‑out 2–4 months. We provide a detailed baseline schedule at contract award.',
     },
     {
-      question: 'Construction of the winning $45 milion?',
-      answer: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.',
+      question: 'Do you handle permits and approvals?',
+      answer:
+        'Yes. We prepare technical submissions, coordinate with authorities, respond to comments and track approvals on your behalf. You receive status updates in our weekly reports.',
     },
     {
-      question: 'How to create cities and communites that solve?',
-      answer: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.',
+      question: 'What warranties and documentation do we receive at handover?',
+      answer:
+        'You receive as‑built drawings, O&M manuals, manufacturer warranties, test certificates and a defects liability period (DLP) typically 12–24 months depending on scope.',
+    },
+    {
+      question: 'How do you manage site safety and quality control?',
+      answer:
+        'We run a zero‑harm policy with daily toolbox talks, method statements and permits‑to‑work. Quality is controlled via ITPs, hold points, third‑party testing and a digital snag list before practical completion.',
+    },
+    {
+      question: 'Can you build to sustainability targets (LEED/BREEAM)?',
+      answer:
+        'Yes. We integrate energy modelling, low‑VOC materials, waste segregation, water/lighting efficiencies and commissioning to meet the required certification level.',
     },
   ];
   

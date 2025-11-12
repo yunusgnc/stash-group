@@ -4,7 +4,7 @@ import './globals.css';
 import ClientBody from './ClientBody';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
-const siteName = 'stash gruop';
+const siteName = 'STAS GROUP D.O.O';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -13,9 +13,9 @@ export const metadata: Metadata = {
     template: `%s | ${siteName}`,
   },
   description:
-    'stash gruop delivers end-to-end construction, contracting, project management, and engineering solutions for residential, commercial, and industrial projects with quality, speed, and reliability.',
+    'STAS GROUP D.O.O delivers end-to-end construction, contracting, project management, and engineering solutions for residential, commercial, and industrial projects with quality, speed, and reliability.',
   keywords: [
-    'stash gruop',
+    'STAS GROUP D.O.O',
     'construction',
     'contracting',
     'engineering',
